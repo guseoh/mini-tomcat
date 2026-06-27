@@ -1,30 +1,117 @@
-### IntelliJ IDEA ###
+### Java / Gradle ###
+.gradle/
+build/
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
-.kotlin
+bin/
+*.class
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.ipr
+*.iws
 
 ### Eclipse ###
-.apt_generated
 .classpath
-.factorypath
 .project
-.settings
+.settings/
+.factorypath
+.apt_generated/
+.sts4-cache/
 .springBeans
-.sts4-cache
-bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-
-### VS Code ###
+### Visual Studio Code ###
 .vscode/
 
-### Mac OS ###
+### Operating System ###
 .DS_Store
+Thumbs.db
+desktop.ini
+
+### Environment and local configuration ###
+.env
+.env.*
+!.env.example
+
+*.local.properties
+*.local.yml
+*.local.yaml
+*.local.json
+
+config/local/
+config/private/
+
+compose.override.yaml
+compose.local.yaml
+
+### Secrets and credentials ###
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+credentials.json
+secrets.json
+
+.kube/
+*.kubeconfig
+
+deploy/kubernetes/secret.yaml
+deploy/kubernetes/*-secret.yaml
+deploy/kubernetes/*-secrets.yaml
+
+### Runtime files ###
+logs/
+*.log
+*.log.*
+*.pid
+*.pid.lock
+
+tmp/
+temp/
+work/
+
+### JVM diagnostics ###
+hs_err_pid*
+replay_pid*
+*.hprof
+*.jfr
+
+heapdump/
+dumps/
+diagnostics/
+
+### Test and coverage output ###
+test-results/
+coverage/
+*.exec
+
+### Docker local data ###
+.docker/
+docker-data/
+volumes/
+
+### Prometheus local data ###
+infra/prometheus/data/
+prometheus-data/
+
+### Grafana local data ###
+infra/grafana/data/
+grafana-data/
+
+### k6 raw results ###
+load-tests/results/
+load-tests/output/
+
+docs/load-test-results/*.json
+docs/load-test-results/*.csv
+docs/load-test-results/*.html
+docs/load-test-results/*.xml
+docs/load-test-results/*.gz
+docs/load-test-results/*.zip
+
+### Local certificates and generated files ###
+certs/private/
+generated/
