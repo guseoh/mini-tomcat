@@ -1,5 +1,8 @@
 package com.guseoh.minitomcat.lifecycle;
 
+/**
+ * Lifecycle 상태와 상태 전이 규칙 관리
+ */
 public final class LifecycleManager {
 
     private LifecycleState state = LifecycleState.NEW;
